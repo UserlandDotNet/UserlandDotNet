@@ -3,12 +3,12 @@
 [![.NET](https://img.shields.io/badge/.NET-6%2B-blue)](https://dotnet.microsoft.com/)
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 [![NuGet](https://img.shields.io/nuget/v/CurlDotNet.svg)](https://www.nuget.org/packages/CurlDotNet/)
-[![Build Status](https://img.shields.io/github/actions/workflow/status/ironsoftware/UserlandDotNet/build.yml?branch=main)](https://github.com/ironsoftware/UserlandDotNet/actions)
+[![GitHub](https://img.shields.io/badge/GitHub-curl--dot--net-blue?logo=github)](https://github.com/jacob-mellor/curl-dot-net)
 [![Released](https://img.shields.io/badge/Released-Nov%2016%202025-brightgreen)](https://www.nuget.org/packages/CurlDotNet/)
 
 ## Overview
 
-**🎉 CurlDotNet v1.0 Released Today!** [Available now on NuGet](https://www.nuget.org/packages/CurlDotNet/) - The first module of UserlandDotNet is live!
+**🎉 CurlDotNet is live!** [Available on NuGet](https://www.nuget.org/packages/CurlDotNet/) - the first module of UserlandDotNet, in production since November 2025 and actively maintained.
 
 Welcome to **UserlandDotNet**: the open-source initiative that brings native C# curl, C# SSH, .NET curl, .NET wget, and all your favorite Linux commands to .NET developers — without any native dependencies or shell execution.
 
@@ -29,7 +29,8 @@ No shells. No native binaries. Just C#.
 
 ## 📢 Latest News
 
-- **November 16, 2025**: [CurlDotNet v1.0 Released on NuGet!](https://www.nuget.org/packages/CurlDotNet/) - Production-ready!
+- **2026**: CurlDotNet v9.x series - binary-safe downloads, digest auth, trace logging, AWS SigV4, --json, proxy/TLS fixes
+- **November 16, 2025**: [CurlDotNet v1.0 released on NuGet](https://www.nuget.org/packages/CurlDotNet/) - production-ready!
 - **Coming Soon**: Technical deep-dives on [dev.to](https://dev.to/iron-software)
 - **Join the Discussion**: Connect with [Jacob Mellor on LinkedIn](https://www.linkedin.com/in/jacob-mellor-iron-software/)
 
@@ -112,8 +113,8 @@ graph TB
         
         subgraph "Network Tools"
             Curl[CurlDotNet<br/>✅ Released]
-            Wget[WgetDotNet<br/>🚧 Q1 2026]
-            SSH[SshDotNet<br/>📋 Q2 2026]
+            Wget[WgetDotNet<br/>🚧 In development]
+            SSH[SshDotNet<br/>📋 Planned]
             NC[NetcatDotNet]
         end
         
@@ -323,7 +324,7 @@ Console.WriteLine(code);
 
 ## C# wget - File Downloads Revolutionized
 
-Coming Q1 2026: WgetDotNet brings wget's power to .NET.
+In development: WgetDotNet brings wget's power to .NET.
 
 ### The wget Problem in .NET
 
@@ -471,7 +472,7 @@ dotnet add package CurlDotNet
 Install-Package CurlDotNet
 
 # Add to your .csproj
-<PackageReference Include="CurlDotNet" Version="1.0.0" />
+<PackageReference Include="CurlDotNet" Version="*" />
 ```
 
 ### Your First Request - Three Ways
@@ -544,7 +545,7 @@ var response = await request.SendAsync();
 
 ### "C# wget download file with resume"
 **Problem:** HttpClient doesn't support resumable downloads.  
-**Solution:** `WgetDotNet.Download().Resume()` (Coming Q1 2026).
+**Solution:** `WgetDotNet.Download().Resume()` (in development).
 
 ### "Run Linux commands in C#"
 **Problem:** Process.Start() is a security nightmare.  
@@ -552,7 +553,7 @@ var response = await request.SendAsync();
 
 ### "C# SSH without PuTTY"
 **Problem:** External dependencies and complex APIs.  
-**Solution:** `SshDotNet` with curl-like syntax (Coming Q2 2026).
+**Solution:** `SshDotNet` with curl-like syntax (planned).
 
 ### "grep in C# for log files"
 **Problem:** Regex with StreamReader is tedious.  
@@ -682,7 +683,7 @@ await Curl.Get(url).SendAsync();  // Safe, validated, secure
 We need you! Here's how to help:
 
 ### Quick Wins
-- 🐛 **Report bugs** - [Open an issue](https://github.com/ironsoftware/UserlandDotNet/issues)
+- 🐛 **Report bugs** - [Open an issue](https://github.com/jacob-mellor/curl-dot-net/issues) (yes, Issues are open - please use them!)
 - 💡 **Request features** - Tell us what curl flags you need
 - 📝 **Improve docs** - PRs always welcome
 - ⭐ **Star the repo** - Help others discover UserlandDotNet
@@ -690,8 +691,8 @@ We need you! Here's how to help:
 ### Code Contributions
 ```bash
 # Fork and clone
-git clone https://github.com/YOUR-USERNAME/UserlandDotNet.git
-cd UserlandDotNet
+git clone https://github.com/YOUR-USERNAME/curl-dot-net.git
+cd curl-dot-net
 
 # Create feature branch
 git checkout -b feature/add-curl-flag-x
@@ -714,10 +715,10 @@ git push origin feature/add-curl-flag-x
 
 ## Community & Support
 
-- **GitHub**: [Issues](https://github.com/ironsoftware/UserlandDotNet/issues) | [Discussions](https://github.com/ironsoftware/UserlandDotNet/discussions)
+- **GitHub**: [Issues](https://github.com/jacob-mellor/curl-dot-net/issues) | [Discussions](https://github.com/jacob-mellor/curl-dot-net/issues)
 - **Social**: [@ironsoftwareinc](https://twitter.com/ironsoftwareinc) | [dev.to](https://dev.to/iron-software)
 - **Leadership**: [Jacob Mellor on LinkedIn](https://www.linkedin.com/in/jacob-mellor-iron-software/) | [Author Profile](https://ironsoftware.com/about-us/authors/jacobmellor/)
-- **Support**: [Documentation](https://github.com/ironsoftware/UserlandDotNet/wiki) | [API Reference](https://ironsoftware.com/userlanddotnet/api/)
+- **Support**: [Documentation](https://jacob-mellor.github.io/curl-dot-net/) | [API Reference](https://ironsoftware.com/userlanddotnet/api/)
 
 ## FAQ
 
@@ -778,7 +779,7 @@ Special thanks to:
 
 **Stop translating curl commands. Start using them.**
 
-### ⭐ Star the repo • 🚀 [Get CurlDotNet](https://www.nuget.org/packages/CurlDotNet/) • 💬 [Join Discussion](https://github.com/ironsoftware/UserlandDotNet/discussions)
+### ⭐ Star the repo • 🚀 [Get CurlDotNet](https://www.nuget.org/packages/CurlDotNet/) • 💬 [Join Discussion](https://github.com/jacob-mellor/curl-dot-net/issues)
 
 ### Built with ❤️ by [Iron Software](https://ironsoftware.com)
 
